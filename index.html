@@ -3,113 +3,210 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>FTC Team 33943</title>
-<link rel="icon" href="favicon.png" type="image/x-icon">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<title>Usually Functional | FTC Team 33943</title>
+<meta name="description" content="Usually Functional, FTC Team 33943. An independent community robotics team from Hornsby, Sydney, competing to win in the 2026-27 BIOBUZZ season.">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--cyan:#00e5ff;--bg:#0d0d0d;--surface:#111;--border:rgba(255,255,255,.1);--text:#d0d0d0;--dim:#777}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:'IBM Plex Sans',sans-serif;background:var(--bg);color:#f0f0f0;overflow-x:hidden;font-size:17px;line-height:1.8}
-.logo,.hero-num{font-family:'Courier New',monospace}
-
-a{color:var(--cyan);text-decoration:none}
-a:hover{text-decoration:underline}
-
-header{display:flex;justify-content:space-between;align-items:center;padding:1.5rem 5%;border-bottom:1px solid var(--border);position:sticky;top:0;background:rgba(8,8,8,.9);backdrop-filter:blur(8px);z-index:100}
-.logo{font-weight:700;font-size:1rem;letter-spacing:.15em;color:var(--cyan)}
-nav{display:flex;gap:2rem}
-nav a{color:#aaa;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;transition:color .2s}
-nav a:hover{color:#fff;text-decoration:none}
-
-.hero{padding:8rem 5% 6rem;border-bottom:1px solid var(--border)}
-.hero-num{font-size:clamp(4rem,12vw,9rem);font-weight:700;color:var(--cyan);letter-spacing:-.02em;line-height:1}
-.hero-name{font-size:clamp(1.4rem,4vw,2.5rem);font-weight:400;margin:.5rem 0 1rem;color:#fff}
-.hero-sub{color:var(--dim);font-size:.9rem;letter-spacing:.08em;text-transform:uppercase}
-.hero-cta{display:inline-block;margin-top:2.5rem;padding:.7rem 2rem;border:1px solid var(--cyan);color:var(--cyan);font-family:inherit;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;transition:background .2s,color .2s}
-.hero-cta:hover{background:var(--cyan);color:#000;text-decoration:none}
-
-section{padding:5rem 5%;border-bottom:1px solid var(--border)}
-h2{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);margin-bottom:3rem}
-
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);margin-top:2rem}
-.stat{background:var(--bg);padding:2rem;text-align:center}
-.stat-n{font-size:2.5rem;font-weight:700;color:#fff}
-.stat-l{font-size:.75rem;color:#999;letter-spacing:.1em;text-transform:uppercase;margin-top:.25rem}
-
-.about-text{max-width:640px;color:#ccc;font-size:.95rem}
-
-.stack{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1rem}
-.tag{padding:.4rem 1rem;border:1px solid rgba(255,255,255,.2);color:#ccc;font-size:.8rem;letter-spacing:.05em}
-
-.content-text{color:#ccc;font-size:.95rem}
-
-footer{padding:2rem 5%;color:var(--dim);font-size:.8rem;letter-spacing:.05em}
-
-@media(max-width:600px){
-  nav{gap:1rem}
-  .stats{grid-template-columns:1fr}
+:root{--ink:#241d57;--indigo:#342c6f;--cyan:#2db5e5;--paper:#f3f8fd;--white:#fff;--yellow:#ffd23f;
+ --display:'Bricolage Grotesque',system-ui,sans-serif;--body:'Figtree',system-ui,sans-serif;--edge:max(1.25rem,calc((100vw - 1120px)/2))}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{font:1.0625rem/1.65 var(--body);color:var(--ink);background:var(--paper);overflow-x:hidden}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(3.1rem,9vw,7rem)}
+h2{font-size:clamp(2.1rem,5vw,3.6rem);margin-bottom:1.25rem}
+h3{font-size:1.4rem;margin-bottom:.4rem}
+p{max-width:62ch}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+header{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:.25rem 2rem;justify-content:space-between;align-items:center;padding:.9rem var(--edge);background:var(--paper);border-bottom:3px solid var(--ink)}
+.brand{font:800 1.2rem var(--display);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem}
+nav a{font-weight:600;text-decoration:none}
+nav a:hover{text-decoration:underline}
+section{padding:clamp(3.5rem,8vw,6.5rem) var(--edge)}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:3rem;align-items:center}
+.hero p{font-size:1.25rem;margin:1.5rem 0 2rem}
+.btn{display:inline-block;font:600 1.05rem var(--body);color:var(--ink);background:var(--yellow);border:3px solid var(--ink);border-radius:999px;padding:.7rem 1.5rem;text-decoration:none;cursor:pointer;box-shadow:0 4px 0 var(--ink)}
+.btn:active{transform:translateY(4px);box-shadow:none}
+.tester{background:var(--white);border:3px solid var(--ink);border-radius:28px;padding:1.75rem;transform:rotate(2deg);box-shadow:10px 10px 0 var(--cyan)}
+.tester output{display:block;font:800 2rem/1.1 var(--display);min-height:6.6rem;margin:.5rem 0 1.25rem}
+.board{background:var(--indigo);color:var(--white)}
+.versus{width:100%;border-collapse:collapse;margin-top:2.5rem}
+.versus th,.versus td{text-align:left;vertical-align:top;padding:1rem 1rem 1rem 0;border-bottom:2px solid #ffffff33;width:50%}
+.versus th{font:800 1.4rem var(--display)}
+.versus td+td,.versus th+th{color:var(--yellow)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.split p+p{margin-top:1rem}
+.facts{list-style:none;align-self:start;border-top:3px solid var(--ink)}
+.facts li{display:flex;justify-content:space-between;gap:1rem;padding:.85rem 0;border-bottom:1px solid #241d5733}
+.facts b{text-align:right}
+.season{background:var(--cyan)}
+.match{display:grid;grid-template-columns:30fr 24fr 70fr 34fr;margin:2.5rem 0 1rem;border:3px solid var(--ink);border-radius:18px;overflow:hidden;background:var(--white)}
+.match div{padding:1rem;border-right:3px solid var(--ink);min-width:0}
+.match div:last-child{border:0;background:var(--yellow)}
+.match div:nth-child(1){background:var(--indigo);color:var(--white)}
+.match div:nth-child(2){background:repeating-linear-gradient(45deg,#fff 0 8px,#dbe8f5 8px 16px)}
+.match b{display:block;font:800 1.5rem var(--display)}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;margin-top:2.5rem}
+.trio>div{border-top:6px solid var(--cyan);padding-top:1rem}
+.faq{max-width:760px;margin-top:2rem}
+details{border-bottom:2px solid var(--ink)}
+summary{cursor:pointer;font:600 1.15rem var(--body);padding:1.1rem 0}
+details p{padding-bottom:1.25rem}
+.sponsors{background:var(--white)}
+.logos{display:flex;flex-wrap:wrap;gap:2rem;align-items:center;margin:2.5rem 0}
+.logos img{width:min(340px,100%);height:auto}
+.join{background:var(--yellow)}
+.join .btn{background:var(--white);margin-top:2rem}
+footer{background:var(--ink);color:var(--white);padding:2.5rem var(--edge);display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
+@media(max-width:800px){
+ .hero,.split,.trio{grid-template-columns:1fr}
+ .match{grid-template-columns:1fr}
+ .match div{border-right:0;border-bottom:3px solid var(--ink)}
+ header{position:static}
 }
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <header>
-  <div class="logo">TEAM 33943</div>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#tech">Tech</a>
-    <a href="#contact">Contact</a>
+  <a class="brand" href="#top">Usually Functional 33943</a>
+  <nav aria-label="Main">
+    <a href="#team">Team</a>
+    <a href="#season">Season</a>
+    <a href="#robot">Robot</a>
     <a href="#sponsors">Sponsors</a>
+    <a href="#join">Contact</a>
   </nav>
 </header>
 
+<main id="top">
 <section class="hero">
-  <div class="hero-num">33943</div>
-  <div class="hero-name">Usually Functional</div>
-  <div class="hero-sub">Hornsby's Premier Community FTC Robotics Team</div>
-  <a href="#about" class="hero-cta">Discover More</a>
-</section>
-
-<section id="about">
-  <h2>About Us</h2>
-  <p class="about-text">We are <strong>Usually Functional</strong>, an FTC robotics team based in Hornsby. With 5 dedicated members, we combine innovation, precision engineering, and teamwork to compete at the highest level. Our team thrives on solving complex challenges and pushing the boundaries of what's possible in robotics competition.</p>
-  <div class="stats">
-    <div class="stat"><div class="stat-n">5</div><div class="stat-l">Team Members</div></div>
-    <div class="stat"><div class="stat-n">33943</div><div class="stat-l">Team Number</div></div>
-    <div class="stat"><div class="stat-n">100%</div><div class="stat-l">Dedication</div></div>
+  <div>
+    <h1>Here to win. Usually functional.</h1>
+    <p>We're FTC Team 33943, an independent community robotics team from Hornsby. We want the whole thing, and we plan to enjoy ourselves on the way there.</p>
+    <a class="btn" href="#team">Meet the team</a>
+  </div>
+  <div class="tester">
+    <p>Is the robot working?</p>
+    <output id="status" aria-live="polite">Only one way to find out.</output>
+    <button class="btn" id="test" type="button">Run a test</button>
   </div>
 </section>
 
-<section id="tech">
-  <h2>Tech Stack</h2>
-  <div class="stack">
-    <div class="tag">Java</div>
-    <div class="tag">Onshape</div>
-    <div class="tag">VS Code</div>
-    <div class="tag">Kicad</div>
+<section class="board">
+  <h2>We're coming for the leaderboard</h2>
+  <p>The top of the table tends to belong to private schools with pay-to-win budgets. We think it could use some new names. Ours, for example.</p>
+  <table class="versus">
+    <thead><tr><th scope="col">The big-budget way</th><th scope="col">Our way</th></tr></thead>
+    <tbody>
+      <tr><td>Buy the fancy part</td><td>Design it in Onshape, then argue about it</td></tr>
+      <tr><td>A school runs the program</td><td>We run it ourselves</td></tr>
+      <tr><td>A dedicated workshop budget</td><td>Local support and careful spending</td></tr>
+      <tr><td>Very serious faces</td><td>Very serious robot, relaxed humans</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="team" class="split">
+  <div>
+    <h2>A community team, on purpose</h2>
+    <p>Usually Functional is not run by any school. Our members come from Normanhurst Boys High School and Cheltenham Girls High School, and the team is ours to build.</p>
+    <p>That means we do the whole job. We design and program the robot, wire it, find sponsors, plan the budget and explain our decisions to judges.</p>
+    <p>Why the name? Because we're honest. Robots break. The good teams find out why, fix it and get back on the field.</p>
+  </div>
+  <ul class="facts">
+    <li><span>Team number</span><b>33943</b></li>
+    <li><span>Competition</span><b>FIRST Tech Challenge</b></li>
+    <li><span>Home</span><b>Hornsby, Sydney</b></li>
+    <li><span>Members</span><b>5</b></li>
+    <li><span>Season</span><b>2026-27</b></li>
+    <li><span>Run by</span><b>The team</b></li>
+  </ul>
+</section>
+
+<section id="season" class="season">
+  <h2>This season: BIOBUZZ</h2>
+  <p>The 2026-27 FIRST Tech Challenge game is BIOBUZZ presented by RTX, a head-to-head alliance challenge with a biodiversity theme. Two teams pair up against two others, so your opponent today could be your partner next match.</p>
+  <div class="match" aria-label="How a match runs">
+    <div><b>30 s</b>Autonomous. The code drives.</div>
+    <div><b>8 s</b>Pick up controllers.</div>
+    <div><b>2 min</b>Driver-controlled. Two drivers, one robot, plenty of shouting.</div>
+    <div><b>Endgame</b>The end of driver control, where matches swing.</div>
+  </div>
+  <p><a href="https://firstinspires.org/robotics/ftc/game-and-season">See the official game and season page</a></p>
+</section>
+
+<section id="robot">
+  <h2>How we build the robot</h2>
+  <p>Photos and specs are on the way as the build comes together. Here is what we work with.</p>
+  <div class="trio">
+    <div><h3>Code</h3><p>We write Java in VS Code. It covers both the autonomous period and the controls our drivers use.</p></div>
+    <div><h3>CAD</h3><p>We model parts and assemblies in Onshape, so we can catch clashes on screen before cutting or printing anything.</p></div>
+    <div><h3>Electronics</h3><p>We use KiCad for circuit design, because sometimes the board we want doesn't exist yet.</p></div>
   </div>
 </section>
 
-<section id="robots">
-  <h2>Our Robots</h2>
-  <p class="content-text">Coming soon.</p>
+<section>
+  <h2>Questions people ask</h2>
+  <div class="faq">
+    <details><summary>What is FIRST Tech Challenge?</summary><p>A robotics competition for school-age students. Teams design, build and program a robot for a new game each season, then compete in alliances. Robots start each match within an 18 inch cube and play on a 12 by 12 foot field.</p></details>
+    <details><summary>Is it only about matches?</summary><p>No. Judged awards look at things like engineering design, innovation, teamwork and community outreach. Gracious Professionalism, meaning compete hard and be decent about it, is part of the program.</p></details>
+    <details><summary>Are you a school team?</summary><p>No. We're an independent community team with members from two schools.</p></details>
+    <details><summary>Does the robot really work?</summary><p>Usually.</p></details>
+  </div>
 </section>
 
-<section id="contact">
-  <h2>Get In Touch</h2>
-  <p class="content-text">Interested in learning more about our team or following our journey? We're always excited to connect with fellow robotics enthusiasts, sponsors, and supporters.</p>
-  <a href="#" class="hero-cta" style="margin-top:1.5rem;display:inline-block">Contact Us</a>
+<section id="sponsors" class="sponsors">
+  <h2>Our sponsors</h2>
+  <p>An independent team has no school budget behind it, so sponsors make a real difference.</p>
+  <div class="logos"><img src="priocam.svg" alt="PrioCam" width="1095" height="736"></div>
+  <p>Sponsorship helps pay for things like parts, electronics, competition fees and getting to events. If your business wants to back a local team, <a href="#join">talk to us</a>.</p>
 </section>
 
-<section id="sponsors">
-  <h2>Sponsors</h2>
-  <p class="content-text">Coming soon after sponsors are finalised.</p>
+<section id="join" class="join">
+  <h2>Come say hello</h2>
+  <p>Sponsor, mentor, fellow team or curious neighbour, we'd like to hear from you. Rival teams are welcome too. We'll be friendly right up until the match starts.</p>
+  <p id="soon">Contact details are coming soon.</p>
+  <a class="btn" id="mail" hidden>Email the team</a>
 </section>
+</main>
 
 <footer>
-  &copy; 2026–27 FTC Team 33943 — Usually Functional, Hornsby
+  <span>&copy; 2026-27 Usually Functional, FTC Team 33943</span>
+  <span>Hornsby, Sydney</span>
 </footer>
 
+<script>
+// Put the team's email address between the quotes to show the contact button.
+const CONTACT_EMAIL = "";
+if (CONTACT_EMAIL) {
+  const a = document.getElementById("mail");
+  a.href = "mailto:" + CONTACT_EMAIL;
+  a.hidden = false;
+  document.getElementById("soon").hidden = true;
+}
+
+const results = [
+  "Yes. Suspicious.",
+  "Yes! Nobody touch anything.",
+  "Mostly. One wheel has opinions.",
+  "No. It was working a second ago.",
+  "Yes, after turning it off and on.",
+  "Check the battery. Always the battery."
+];
+let last = -1;
+document.getElementById("test").addEventListener("click", () => {
+  let i;
+  do { i = Math.floor(Math.random() * results.length); } while (i === last);
+  last = i;
+  document.getElementById("status").textContent = results[i];
+});
+</script>
 </body>
 </html>
